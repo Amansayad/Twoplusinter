@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "unzip -o \"TwoPlus Gym Research Vercel Zip.zip\" -d .",
+  "buildCommand": "unzip -o \"TwoPlus Gym Research Vercel Zip.zip\" -d . && cp index-new.html index.html",
   "outputDirectory": ".",
   "framework": null
 }
